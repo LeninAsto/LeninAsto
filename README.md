@@ -8,7 +8,11 @@
     
   I just want to be a recognized programmer =D
   
-  PSD: All projects I create (excluding those made with AI)—whether drawings, audio, images, or otherwise—will be licensed under CC BY-SA, while code-based projects will be licensed under GPL, Apache, or MIT. I am aware that this allows others to use my projects however they wish, which could potentially lead to disadvantages for me—economically or otherwise—but my goal is for more creators to become familiar with my work =). I will rely solely on donations for support.
+  **P.S.:** Unless otherwise stated, all my publicly released original creations (excluding AI-generated content)—whether drawings, music, images, animations, or other creative works—will be licensed under CC BY-SA 4.0, while software and source code will be licensed under GPL, Apache 2.0, or MIT, depending on the project.
+
+I'm aware that these licenses allow others to freely use, modify, redistribute, and even commercialize my work, provided they respect the respective license terms. While this may have some disadvantages for me, financially or otherwise, my goal is to encourage more creators to discover, enjoy, and build upon my work =).
+
+For now, I intend to keep my creations freely accessible and rely solely on voluntary donations for support.
 
 
 Active hours: 
